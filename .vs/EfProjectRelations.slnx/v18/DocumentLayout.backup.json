@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\EfProjectRelations\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\EfProjectRelations\\EfProjectRelations\\Migrations\\20260624220121_addedcodes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EfProjectRelations\\Migrations\\20260624220121_addedcodes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A3D4DD-5498-4867-95F8-AFDCC5E21E4B}|EfProjectRelations\\EfProjectRelations.csproj|c:\\users\\user\\source\\repos\\efprojectrelations\\efprojectrelations\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10A3D4DD-5498-4867-95F8-AFDCC5E21E4B}|EfProjectRelations\\EfProjectRelations.csproj|solutionrelative:efprojectrelations\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A3D4DD-5498-4867-95F8-AFDCC5E21E4B}|EfProjectRelations\\EfProjectRelations.csproj|c:\\users\\user\\source\\repos\\efprojectrelations\\efprojectrelations\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10A3D4DD-5498-4867-95F8-AFDCC5E21E4B}|EfProjectRelations\\EfProjectRelations.csproj|solutionrelative:efprojectrelations\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A3D4DD-5498-4867-95F8-AFDCC5E21E4B}|EfProjectRelations\\EfProjectRelations.csproj|c:\\users\\user\\source\\repos\\efprojectrelations\\efprojectrelations\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10A3D4DD-5498-4867-95F8-AFDCC5E21E4B}|EfProjectRelations\\EfProjectRelations.csproj|solutionrelative:efprojectrelations\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A3D4DD-5498-4867-95F8-AFDCC5E21E4B}|EfProjectRelations\\EfProjectRelations.csproj|c:\\users\\user\\source\\repos\\efprojectrelations\\efprojectrelations\\services\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10A3D4DD-5498-4867-95F8-AFDCC5E21E4B}|EfProjectRelations\\EfProjectRelations.csproj|solutionrelative:efprojectrelations\\services\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260624220121_addedcodes.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\EfProjectRelations\\EfProjectRelations\\Migrations\\20260624220121_addedcodes.cs",
+              "RelativeDocumentMoniker": "EfProjectRelations\\Migrations\\20260624220121_addedcodes.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\EfProjectRelations\\EfProjectRelations\\Migrations\\20260624220121_addedcodes.cs",
+              "RelativeToolTip": "EfProjectRelations\\Migrations\\20260624220121_addedcodes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T22:01:21.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\EfProjectRelations\\EfProjectRelations\\Services\\Interfaces\\IStudentService.cs",
+              "RelativeDocumentMoniker": "EfProjectRelations\\Services\\Interfaces\\IStudentService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\EfProjectRelations\\EfProjectRelations\\Services\\Interfaces\\IStudentService.cs",
+              "RelativeToolTip": "EfProjectRelations\\Services\\Interfaces\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T21:55:05.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\EfProjectRelations\\EfProjectRelations\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "EfProjectRelations\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\EfProjectRelations\\EfProjectRelations\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "EfProjectRelations\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAYwCgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T21:24:39.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\EfProjectRelations\\EfProjectRelations\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "EfProjectRelations\\Services\\StudentService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\EfProjectRelations\\EfProjectRelations\\Services\\StudentService.cs",
+              "RelativeToolTip": "EfProjectRelations\\Services\\StudentService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T21:24:20.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\EfProjectRelations\\EfProjectRelations\\Program.cs",
+              "RelativeDocumentMoniker": "EfProjectRelations\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\EfProjectRelations\\EfProjectRelations\\Program.cs",
+              "RelativeToolTip": "EfProjectRelations\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAQwA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T21:12:23.002Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
