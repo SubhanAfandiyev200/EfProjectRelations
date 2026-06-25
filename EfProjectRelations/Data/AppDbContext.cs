@@ -16,7 +16,7 @@ namespace EfProjectRelations.Data
         public DbSet<StudentGroup> StudentGroups { get; set; }
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
-            optionsBuilder.UseSqlServer("Server=DESKTOP-B24N2SA\\SQLEXPRESS;Database=PA102EfDataBaseRelations;Trusted_Connection=True;TrustServerCertificate=True;");
+            optionsBuilder.UseSqlServer("Server=JUPITER09\\MAIN;Database=PA102EfDataBaseRelations;Trusted_Connection=True;TrustServerCertificate=True;");
         }
     }
 }

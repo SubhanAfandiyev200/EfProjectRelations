@@ -12,4 +12,4 @@ var context = new AppDbContext();
 //await roomController.GetById();
 var stuService = new StudentService(context);
 var stuController = new StudentController(stuService);
-await stuController.RemoveStudentFromGroup();
+await stuController.Create();
